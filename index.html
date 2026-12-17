@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The AI Booking Path Report</title>
+<meta name="claude:search" content="One-page website for an independent hospitality research study on where AI assistants send travelers when they ask to book. Shows a booking path diagram from traveler to AI assistant to booking handoffs, the study scope, release schedule, method and contact. Navy and orange research landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1626);--ink:light-dark(#0f1b2d,#e9eef5);--soft:light-dark(#4a5a70,#a9b6c8);--navy:#0d2240;--orange:#f26b21;--panel:light-dark(#f3f5f8,#12223a);--line:light-dark(#d9dfe7,#24395a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(34px,5.2vw,52px);font-weight:700}
+h2{font-size:clamp(26px,3.4vw,36px)}
+h3{font-size:19px}
+p{margin:0 0 1em;max-width:66ch}
+a{color:inherit}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{background:var(--navy);color:#fff;padding:14px max(5vw,16px)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between}
+nav b{font-family:"Space Grotesk",sans-serif;font-size:18px}
+nav b::after{content:"";display:inline-block;width:28px;height:3px;background:var(--orange);margin-left:10px;vertical-align:middle}
+nav .links{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px}
+nav .links a{text-decoration:none;opacity:.9;padding:8px 0}
+nav .links a:hover,nav .links a:focus-visible{opacity:1;text-decoration:underline}
+.hero{background:var(--navy);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero p{color:#c9d5e6;font-size:18px}
+.kicker{color:var(--orange);font-weight:600;margin-bottom:.6em}
+.cta{display:inline-block;background:var(--orange);color:#fff;font-weight:600;text-decoration:none;padding:12px 20px;border-radius:6px;margin-top:6px}
+.cta:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.note{font-size:14px;color:#9fb2cc;margin-top:14px}
+svg{width:100%;height:auto;display:block}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:24px;margin-top:20px}
+.stat strong{display:block;font-family:"Space Grotesk",sans-serif;font-size:clamp(40px,5vw,56px);line-height:1;color:var(--orange)}
+.stat span{color:var(--soft)}
+.cats{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;padding:0;list-style:none}
+.cats li{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px}
+.alt{background:var(--panel)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:0;margin-top:24px;border-top:3px solid var(--navy)}
+:root[data-theme=dark] .steps,.steps{border-top-color:light-dark(var(--navy),var(--orange))}
+.step{padding:18px 18px 8px 0}
+.step time{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:22px;display:block}
+.step.now time{color:var(--orange)}
+.step p{color:var(--soft);font-size:15.5px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px 48px;margin-top:20px}
+.cols ul{margin:0;padding-left:1.1em}
+.cols li{margin-bottom:.5em}
+.results{border:2px dashed var(--line);border-radius:10px;padding:24px;margin-top:20px}
+.results p{margin:0}
+footer{background:var(--navy);color:#c9d5e6}
+footer h2{color:#fff}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px 48px}
+footer .mail{font-size:18px;color:#fff;font-weight:600}
+.disc{font-size:14.5px;color:#9fb2cc;border-top:1px solid #24395a;margin-top:28px;padding-top:16px;grid-column:1/-1}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Rounded Hospitality</b><div class="links"><a href="#study">The study</a><a href="#releases">Releases</a><a href="#method">Method</a><a href="#about">About</a></div></div></nav>
+
+<header class="hero band"><div class="wrap">
+  <div>
+    <p class="kicker">The AI Booking Path Report, Q1 2027</p>
+    <h1>When a traveler asks AI to book, where does the trip go?</h1>
+    <p>A traveler types a plain request into an AI assistant. We follow each answer to the handoff, the brand site, the OTA, the in-chat app or the travel advisor, and ask who gets paid along the way.</p>
+    <a class="cta" href="#releases">First release January 12</a>
+    <p class="note">Results, charts and the full report arrive here on January 12, 2027.</p>
+  </div>
+  <svg id="path" viewBox="0 0 560 400" role="img" aria-label="Booking path: a traveler asks an AI assistant, which hands off to a brand site, an OTA, metasearch, an in-chat app, an ad or a travel advisor">
+    <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#f26b21"/><stop offset="1" stop-color="#ffb07a"/></linearGradient></defs>
+    <g fill="none" stroke="#3a5680" stroke-width="2.5" id="lines"></g>
+    <g id="nodes" font-family="Inter,sans-serif" font-size="14" fill="#fff"></g>
+  </svg>
+</div></header>
+
+<section id="study" class="band"><div class="wrap">
+  <h2>Real traveler questions, seven assistants, every answer logged</h2>
+  <p>Each prompt is the kind of thing a real person types, such as a hotel near a venue, a group dinner or a pre-cruise night. Each runs in a fresh chat on a clean account, and we record where the answer sends the traveler.</p>
+  <div class="stats">
+    <div class="stat"><strong>58</strong><span>traveler prompts</span></div>
+    <div class="stat"><strong>7</strong><span>AI assistants</span></div>
+    <div class="stat"><strong>406</strong><span>answers logged</span></div>
+    <div class="stat"><strong>12</strong><span>multi-turn journeys</span></div>
+  </div>
+  <ul class="cats" aria-label="Assistants tested"><li>ChatGPT</li><li>Gemini</li><li>Google AI Mode</li><li>Copilot</li><li>Perplexity</li><li>Claude</li><li>Grok</li></ul>
+  <div class="results"><h3>Headline findings</h3><p>Five one-sentence findings go here on January 12, each with its source line, ready to quote.</p></div>
+</div></section>
+
+<section id="releases" class="band alt"><div class="wrap">
+  <h2>Four releases, one every other Tuesday</h2>
+  <div class="steps">
+    <div class="step now"><time>Jan 12</time><h3>The booking path</h3><p>Where each answer sends the traveler, and whether that path pays a travel advisor.</p></div>
+    <div class="step"><time>Jan 26</time><h3>The AI journey</h3><p>Five-turn conversations that end in the same booking ask, and what shows up along the way.</p></div>
+    <div class="step"><time>Feb 9</time><h3>Pulse survey</h3><p>Nine quick questions, open January 5 to 22, on how people use AI to plan and book.</p></div>
+    <div class="step"><time>Feb 23</time><h3>Showing up in AI answers</h3><p>What the businesses AI recommends have in common.</p></div>
+  </div>
+  <p style="margin-top:12px">The full study repeats every quarter with the same prompts, so each edition can be compared with the last.</p>
+</div></section>
+
+<section id="method" class="band"><div class="wrap">
+  <h2>An open method anyone can repeat</h2>
+  <div class="cols">
+    <ul>
+      <li>Clean accounts, with memory and connected apps off.</li>
+      <li>A new chat for every prompt.</li>
+      <li>The full prompt list and scoring rules are published with the report.</li>
+    </ul>
+    <ul>
+      <li>Paid placement is reported only when the answer shows a visible ad or sponsored label.</li>
+      <li>Not peer reviewed. A practical field study, built to be checked and rerun.</li>
+      <li>Claude, one of the assistants tested, also helped design and run the study.</li>
+    </ul>
+  </div>
+</div></section>
+
+<footer id="about" class="band"><div class="wrap">
+  <div>
+    <h2>About Rounded Hospitality</h2>
+    <p>Rounded Hospitality is Brian Ferrell's independent research on how AI is changing hospitality, across hotels, restaurants, cruise, meetings and the people who book them. Brian has worked hospitality from the restaurant floor and hotel sales to distribution, digital marketing and payments.</p>
+  </div>
+  <div>
+    <h2>Talk with us</h2>
+    <p>Press, associations and anyone curious about the data.</p>
+    <p class="mail">roundedhospitality@gmail.com</p>
+  </div>
+  <p class="disc">Rounded Hospitality is personal research. Brian works in strategic sales at Onyx CenterSource. This study uses no Onyx data and does not represent Onyx CenterSource.</p>
+</div></footer>
+
+<script>
+{
+  const hubs=[
+    {x:70,y:200,t:"Traveler",r:36,c:"#ffffff",ink:"#0d2240"},
+    {x:230,y:200,t:"AI assistant",r:46,c:"url(#g)",ink:"#ffffff"}
+  ];
+  const ends=["Brand site","OTA","Metasearch","In-chat app","Ad","Travel advisor"];
+  const ys=ends.map((_,i)=>40+i*64);
+  const lines=document.getElementById('lines'),nodes=document.getElementById('nodes');
+  lines.innerHTML=`<path d="M106 200 H184"/>`+ys.map(y=>`<path d="M276 200 C340 200 360 ${y} 410 ${y}"/>`).join('');
+  nodes.innerHTML=hubs.map(h=>`<circle cx="${h.x}" cy="${h.y}" r="${h.r}" fill="${h.c}"/><text x="${h.x}" y="${h.y+5}" text-anchor="middle" fill="${h.ink}" font-weight="600">${h.t}</text>`).join('')
+   +ends.map((t,i)=>`<rect x="410" y="${ys[i]-20}" width="140" height="40" rx="20" fill="#16325a" stroke="#3a5680"/><text x="480" y="${ys[i]+5}" text-anchor="middle">${t}</text>`).join('')
+   +`<text x="480" y="395" text-anchor="middle" fill="#f26b21" font-size="13">Who gets paid?</text>`;
+}
+</script>
+</body>
+</html>
