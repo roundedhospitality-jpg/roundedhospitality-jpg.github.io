@@ -57,11 +57,20 @@ footer h2{color:#fff}
 footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px 48px}
 footer .mail{font-size:18px;color:#fff;font-weight:600}
 .disc{font-size:14.5px;color:#9fb2cc;border-top:1px solid #24395a;margin-top:28px;padding-top:16px;grid-column:1/-1}
+.steps a.step{text-decoration:none;color:inherit}
+.steps a.step:hover h3,.steps a.step:focus-visible h3{text-decoration:underline}
+.relhead{display:flex;gap:18px;align-items:flex-start;margin-bottom:8px}
+.num{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:44px;line-height:1;color:var(--orange)}
+.badge{display:inline-block;font-size:13.5px;font-weight:600;color:var(--orange);border:1px solid var(--orange);border-radius:999px;padding:2px 10px;margin-bottom:8px}
+.rel h3{margin-top:4px}
+.citebox{background:var(--panel);border-left:4px solid var(--orange);padding:14px 16px;font-size:15.5px}
+.alt .citebox{background:var(--bg)}
+html{scroll-behavior:smooth}
 @media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>Rounded Hospitality</b><div class="links"><a href="#study">The study</a><a href="#releases">Releases</a><a href="#method">Method</a><a href="#about">About</a></div></div></nav>
+<nav><div class="wrap"><b>Rounded Hospitality</b><div class="links"><a href="#study">The study</a><a href="#releases">Releases</a><a href="#cite">Cite</a><a href="#method">Method</a><a href="#about">About</a></div></div></nav>
 
 <header class="hero band"><div class="wrap">
   <div>
@@ -94,12 +103,102 @@ footer .mail{font-size:18px;color:#fff;font-weight:600}
 <section id="releases" class="band alt"><div class="wrap">
   <h2>Four releases, one every other Tuesday</h2>
   <div class="steps">
-    <div class="step now"><time>Jan 12</time><h3>The booking path</h3><p>Where each answer sends the traveler, and whether that path pays a travel advisor.</p></div>
-    <div class="step"><time>Jan 26</time><h3>The AI journey</h3><p>Five-turn conversations that end in the same booking ask, and what shows up along the way.</p></div>
-    <div class="step"><time>Feb 9</time><h3>Pulse survey</h3><p>Nine quick questions, open January 5 to 22, on how people use AI to plan and book.</p></div>
-    <div class="step"><time>Feb 23</time><h3>Showing up in AI answers</h3><p>What the businesses AI recommends have in common.</p></div>
+    <a class="step now" href="#booking-path"><time>Jan 12</time><h3>The booking path</h3><p>Where each answer sends the traveler, and whether that path pays a travel advisor.</p></a>
+    <a class="step" href="#ai-journey"><time>Jan 26</time><h3>The AI journey</h3><p>Five-turn conversations that end in the same booking ask, and what shows up along the way.</p></a>
+    <a class="step" href="#pulse-survey"><time>Feb 9</time><h3>Pulse survey</h3><p>Nine quick questions on how people use AI to plan and book.</p></a>
+    <a class="step" href="#ai-visibility"><time>Feb 23</time><h3>Showing up in AI answers</h3><p>What the businesses AI recommends have in common.</p></a>
   </div>
   <p style="margin-top:12px">The full study repeats every quarter with the same prompts, so each edition can be compared with the last.</p>
+</div></section>
+
+<section id="booking-path" class="band rel"><div class="wrap">
+  <div class="relhead"><span class="num">01</span><div><span class="badge">Coming January 12, 2027</span><h2>The booking path</h2></div></div>
+  <p>58 traveler prompts, each run once on seven assistants. For every answer we record the first place it sends the traveler to book, and whether that path can pay a travel advisor commission.</p>
+  <div class="cols">
+    <div><h3>Questions it answers</h3><ul>
+      <li>When asked to book, where do AI assistants send the traveler?</li>
+      <li>How often does the path reach a travel advisor?</li>
+      <li>Which assistants favor brand sites, OTAs or their own in-chat apps?</li>
+      <li>Does the answer change by trip type: hotel, restaurant, cruise, group or meeting, corporate?</li>
+    </ul></div>
+    <div><h3>What will be here</h3><ul>
+      <li>Five headline findings, each ready to quote with its source line.</li>
+      <li>Handoff share by assistant, and by trip type.</li>
+      <li>The full prompt list and scoring rules.</li>
+      <li>The answer log as a downloadable file.</li>
+    </ul></div>
+  </div>
+  <div class="results"><p>Findings and charts publish here on January 12.</p></div>
+</div></section>
+
+<section id="ai-journey" class="band rel alt"><div class="wrap">
+  <div class="relhead"><span class="num">02</span><div><span class="badge">Coming January 26, 2027</span><h2>The AI journey</h2></div></div>
+  <p>Real trips are not one question. Twelve five-turn conversations run on all seven assistants, 84 in all, and each ends with the same booking ask as a one-shot prompt. We compare the two endings and log what appears along the way.</p>
+  <div class="cols">
+    <div><h3>Questions it answers</h3><ul>
+      <li>Does a longer conversation change where the traveler is sent to book?</li>
+      <li>Which brands are named at each turn, and which drop out?</li>
+      <li>Where do labeled ads or sponsored results appear?</li>
+      <li>How does the first answer compare with a plain search results page?</li>
+    </ul></div>
+    <div><h3>What will be here</h3><ul>
+      <li>A turn by turn view of how answers narrow.</li>
+      <li>Labeled ads and sponsored placements, by assistant. Paid placement is reported only when the answer shows a visible label.</li>
+      <li>The twelve journey scripts, word for word.</li>
+    </ul></div>
+  </div>
+  <div class="results"><p>Findings and charts publish here on January 26.</p></div>
+</div></section>
+
+<section id="pulse-survey" class="band rel"><div class="wrap">
+  <div class="relhead"><span class="num">03</span><div><span class="badge">Survey opens January 5, results February 9</span><h2>Pulse survey</h2></div></div>
+  <p>The first two releases show what AI recommends. The survey asks people what they actually do with it. Nine questions, about two minutes, open January 5 to 22, 2027.</p>
+  <div class="cols">
+    <div><h3>Questions it answers</h3><ul>
+      <li>How many people use AI to plan travel, dining or events today?</li>
+      <li>Do they trust an AI answer enough to book from it?</li>
+      <li>Where do they go after the AI answer, and who do they call for help?</li>
+    </ul></div>
+    <div><h3>What will be here</h3><ul>
+      <li>The survey link, from January 5.</li>
+      <li>Results by traveler type, and how they compare with what the assistants did.</li>
+      <li>The questions and response counts, published in full.</li>
+    </ul></div>
+  </div>
+  <div class="results"><p>The survey link goes live here on January 5.</p></div>
+</div></section>
+
+<section id="ai-visibility" class="band rel alt"><div class="wrap">
+  <div class="relhead"><span class="num">04</span><div><span class="badge">Coming February 23, 2027</span><h2>Showing up in AI answers</h2></div></div>
+  <p>A practical playbook drawn from the data. We look at the hotels, restaurants, cruise lines and advisors that AI recommends, and what they have in common.</p>
+  <div class="cols">
+    <div><h3>Questions it answers</h3><ul>
+      <li>What do the businesses AI recommends have in common?</li>
+      <li>Which sources do the assistants lean on, and which do they skip?</li>
+      <li>What can a hotel, restaurant or advisor do this quarter to show up?</li>
+    </ul></div>
+    <div><h3>What will be here</h3><ul>
+      <li>A checklist anyone in hospitality can work through.</li>
+      <li>The sources each assistant cited most.</li>
+      <li>Examples from the answer log, with the prompt that produced them.</li>
+    </ul></div>
+  </div>
+  <div class="results"><p>The playbook publishes here on February 23.</p></div>
+</div></section>
+
+<section id="cite" class="band"><div class="wrap">
+  <h2>Cite and follow the study</h2>
+  <div class="cols">
+    <div><h3>How to cite</h3>
+      <p class="citebox">Ferrell, B. (2027). <i>The AI Booking Path Report, Q1 2027</i>. Rounded Hospitality. roundedhospitality.com</p>
+      <p>Each release keeps its own link on this page, and past editions stay online, so a citation never breaks.</p>
+    </div>
+    <div><h3>Editions</h3><ul>
+      <li><b>Q1 2027:</b> releases January 12 to February 23.</li>
+      <li><b>Q2 2027:</b> the same prompts, rerun in April.</li>
+    </ul>
+    <p><a class="cta" href="mailto:roundedhospitality@gmail.com?subject=Send%20me%20each%20release">Get each release by email</a></p></div>
+  </div>
 </div></section>
 
 <section id="method" class="band"><div class="wrap">
