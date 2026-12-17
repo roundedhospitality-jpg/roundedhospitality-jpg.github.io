@@ -3,74 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The AI Booking Path Report</title>
-<meta name="claude:search" content="One-page website for an independent hospitality research study on where AI assistants send travelers when they ask to book. Shows a booking path diagram from traveler to AI assistant to booking handoffs, the study scope, release schedule, method and contact. Navy and orange research landing page.">
+<title>The AI Booking Path Report, a Rounded Hospitality study</title>
+<meta name="description" content="Independent research on where AI assistants send travelers when they ask to book, and who gets paid. 58 prompts, 7 assistants, 406 answers. First release January 12, 2027.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1626);--ink:light-dark(#0f1b2d,#e9eef5);--soft:light-dark(#4a5a70,#a9b6c8);--navy:#0d2240;--orange:#f26b21;--panel:light-dark(#f3f5f8,#12223a);--line:light-dark(#d9dfe7,#24395a)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.08;margin:0 0 .5em}
-h1{font-size:clamp(34px,5.2vw,52px);font-weight:700}
-h2{font-size:clamp(26px,3.4vw,36px)}
-h3{font-size:19px}
-p{margin:0 0 1em;max-width:66ch}
-a{color:inherit}
-.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-nav{background:var(--navy);color:#fff;padding:14px max(5vw,16px)}
-nav .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between}
-nav b{font-family:"Space Grotesk",sans-serif;font-size:18px}
-nav b::after{content:"";display:inline-block;width:28px;height:3px;background:var(--orange);margin-left:10px;vertical-align:middle}
-nav .links{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px}
-nav .links a{text-decoration:none;opacity:.9;padding:8px 0}
-nav .links a:hover,nav .links a:focus-visible{opacity:1;text-decoration:underline}
-.hero{background:var(--navy);color:#fff}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero p{color:#c9d5e6;font-size:18px}
-.kicker{color:var(--orange);font-weight:600;margin-bottom:.6em}
-.cta{display:inline-block;background:var(--orange);color:#fff;font-weight:600;text-decoration:none;padding:12px 20px;border-radius:6px;margin-top:6px}
-.cta:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.note{font-size:14px;color:#9fb2cc;margin-top:14px}
-svg{width:100%;height:auto;display:block}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:24px;margin-top:20px}
-.stat strong{display:block;font-family:"Space Grotesk",sans-serif;font-size:clamp(40px,5vw,56px);line-height:1;color:var(--orange)}
-.stat span{color:var(--soft)}
-.cats{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;padding:0;list-style:none}
-.cats li{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px}
-.alt{background:var(--panel)}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:0;margin-top:24px;border-top:3px solid var(--navy)}
-:root[data-theme=dark] .steps,.steps{border-top-color:light-dark(var(--navy),var(--orange))}
-.step{padding:18px 18px 8px 0}
-.step time{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:22px;display:block}
-.step.now time{color:var(--orange)}
-.step p{color:var(--soft);font-size:15.5px}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px 48px;margin-top:20px}
-.cols ul{margin:0;padding-left:1.1em}
-.cols li{margin-bottom:.5em}
-.results{border:2px dashed var(--line);border-radius:10px;padding:24px;margin-top:20px}
-.results p{margin:0}
-footer{background:var(--navy);color:#c9d5e6}
-footer h2{color:#fff}
-footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px 48px}
-footer .mail{font-size:18px;color:#fff;font-weight:600}
-.disc{font-size:14.5px;color:#9fb2cc;border-top:1px solid #24395a;margin-top:28px;padding-top:16px;grid-column:1/-1}
-.steps a.step{text-decoration:none;color:inherit}
-.steps a.step:hover h3,.steps a.step:focus-visible h3{text-decoration:underline}
-.relhead{display:flex;gap:18px;align-items:flex-start;margin-bottom:8px}
-.num{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:44px;line-height:1;color:var(--orange)}
-.badge{display:inline-block;font-size:13.5px;font-weight:600;color:var(--orange);border:1px solid var(--orange);border-radius:999px;padding:2px 10px;margin-bottom:8px}
-.rel h3{margin-top:4px}
-.citebox{background:var(--panel);border-left:4px solid var(--orange);padding:14px 16px;font-size:15.5px}
-.alt .citebox{background:var(--bg)}
-html{scroll-behavior:smooth}
-@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav><div class="wrap"><b>Rounded Hospitality</b><div class="links"><a href="#study">The study</a><a href="#releases">Releases</a><a href="#cite">Cite</a><a href="#method">Method</a><a href="#about">About</a></div></div></nav>
+<nav><div class="wrap"><b><a href="" style="text-decoration:none">Rounded Hospitality</a></b><div class="links"><a href="#study">The study</a><a href="#releases">Releases</a><a href="#cite">Cite</a><a href="#method">Method</a><a href="#about">About</a><a href="https://www.linkedin.com/in/brianvferrell/">LinkedIn</a></div></div></nav>
 
 <header class="hero band"><div class="wrap">
   <div>
@@ -103,87 +43,12 @@ html{scroll-behavior:smooth}
 <section id="releases" class="band alt"><div class="wrap">
   <h2>Four releases, one every other Tuesday</h2>
   <div class="steps">
-    <a class="step now" href="#booking-path"><time>Jan 12</time><h3>The booking path</h3><p>Where each answer sends the traveler, and whether that path pays a travel advisor.</p></a>
-    <a class="step" href="#ai-journey"><time>Jan 26</time><h3>The AI journey</h3><p>Five-turn conversations that end in the same booking ask, and what shows up along the way.</p></a>
-    <a class="step" href="#pulse-survey"><time>Feb 9</time><h3>Pulse survey</h3><p>Nine quick questions on how people use AI to plan and book.</p></a>
-    <a class="step" href="#ai-visibility"><time>Feb 23</time><h3>Showing up in AI answers</h3><p>What the businesses AI recommends have in common.</p></a>
+    <a class="step now" href="booking-path/"><time>Jan 12</time><h3>The booking path</h3><p>Where each answer sends the traveler, and whether that path pays a travel advisor.</p><span class="more">Release page</span></a>
+    <a class="step" href="ai-journey/"><time>Jan 26</time><h3>The AI journey</h3><p>Five-turn conversations that end in the same booking ask, and what shows up along the way.</p><span class="more">Release page</span></a>
+    <a class="step" href="pulse-survey/"><time>Feb 9</time><h3>Pulse survey</h3><p>Nine quick questions on how people use AI to plan and book.</p><span class="more">Release page</span></a>
+    <a class="step" href="ai-visibility/"><time>Feb 23</time><h3>Showing up in AI answers</h3><p>What the businesses AI recommends have in common.</p><span class="more">Release page</span></a>
   </div>
   <p style="margin-top:12px">The full study repeats every quarter with the same prompts, so each edition can be compared with the last.</p>
-</div></section>
-
-<section id="booking-path" class="band rel"><div class="wrap">
-  <div class="relhead"><span class="num">01</span><div><span class="badge">Coming January 12, 2027</span><h2>The booking path</h2></div></div>
-  <p>58 traveler prompts, each run once on seven assistants. For every answer we record the first place it sends the traveler to book, and whether that path can pay a travel advisor commission.</p>
-  <div class="cols">
-    <div><h3>Questions it answers</h3><ul>
-      <li>When asked to book, where do AI assistants send the traveler?</li>
-      <li>How often does the path reach a travel advisor?</li>
-      <li>Which assistants favor brand sites, OTAs or their own in-chat apps?</li>
-      <li>Does the answer change by trip type: hotel, restaurant, cruise, group or meeting, corporate?</li>
-    </ul></div>
-    <div><h3>What will be here</h3><ul>
-      <li>Five headline findings, each ready to quote with its source line.</li>
-      <li>Handoff share by assistant, and by trip type.</li>
-      <li>The full prompt list and scoring rules.</li>
-      <li>The answer log as a downloadable file.</li>
-    </ul></div>
-  </div>
-  <div class="results"><p>Findings and charts publish here on January 12.</p></div>
-</div></section>
-
-<section id="ai-journey" class="band rel alt"><div class="wrap">
-  <div class="relhead"><span class="num">02</span><div><span class="badge">Coming January 26, 2027</span><h2>The AI journey</h2></div></div>
-  <p>Real trips are not one question. Twelve five-turn conversations run on all seven assistants, 84 in all, and each ends with the same booking ask as a one-shot prompt. We compare the two endings and log what appears along the way.</p>
-  <div class="cols">
-    <div><h3>Questions it answers</h3><ul>
-      <li>Does a longer conversation change where the traveler is sent to book?</li>
-      <li>Which brands are named at each turn, and which drop out?</li>
-      <li>Where do labeled ads or sponsored results appear?</li>
-      <li>How does the first answer compare with a plain search results page?</li>
-    </ul></div>
-    <div><h3>What will be here</h3><ul>
-      <li>A turn by turn view of how answers narrow.</li>
-      <li>Labeled ads and sponsored placements, by assistant. Paid placement is reported only when the answer shows a visible label.</li>
-      <li>The twelve journey scripts, word for word.</li>
-    </ul></div>
-  </div>
-  <div class="results"><p>Findings and charts publish here on January 26.</p></div>
-</div></section>
-
-<section id="pulse-survey" class="band rel"><div class="wrap">
-  <div class="relhead"><span class="num">03</span><div><span class="badge">Survey opens January 5, results February 9</span><h2>Pulse survey</h2></div></div>
-  <p>The first two releases show what AI recommends. The survey asks people what they actually do with it. Nine questions, about two minutes, open January 5 to 22, 2027.</p>
-  <div class="cols">
-    <div><h3>Questions it answers</h3><ul>
-      <li>How many people use AI to plan travel, dining or events today?</li>
-      <li>Do they trust an AI answer enough to book from it?</li>
-      <li>Where do they go after the AI answer, and who do they call for help?</li>
-    </ul></div>
-    <div><h3>What will be here</h3><ul>
-      <li>The survey link, from January 5.</li>
-      <li>Results by traveler type, and how they compare with what the assistants did.</li>
-      <li>The questions and response counts, published in full.</li>
-    </ul></div>
-  </div>
-  <div class="results"><p>The survey link goes live here on January 5.</p></div>
-</div></section>
-
-<section id="ai-visibility" class="band rel alt"><div class="wrap">
-  <div class="relhead"><span class="num">04</span><div><span class="badge">Coming February 23, 2027</span><h2>Showing up in AI answers</h2></div></div>
-  <p>A practical playbook drawn from the data. We look at the hotels, restaurants, cruise lines and advisors that AI recommends, and what they have in common.</p>
-  <div class="cols">
-    <div><h3>Questions it answers</h3><ul>
-      <li>What do the businesses AI recommends have in common?</li>
-      <li>Which sources do the assistants lean on, and which do they skip?</li>
-      <li>What can a hotel, restaurant or advisor do this quarter to show up?</li>
-    </ul></div>
-    <div><h3>What will be here</h3><ul>
-      <li>A checklist anyone in hospitality can work through.</li>
-      <li>The sources each assistant cited most.</li>
-      <li>Examples from the answer log, with the prompt that produced them.</li>
-    </ul></div>
-  </div>
-  <div class="results"><p>The playbook publishes here on February 23.</p></div>
 </div></section>
 
 <section id="cite" class="band"><div class="wrap">
@@ -191,7 +56,7 @@ html{scroll-behavior:smooth}
   <div class="cols">
     <div><h3>How to cite</h3>
       <p class="citebox">Ferrell, B. (2027). <i>The AI Booking Path Report, Q1 2027</i>. Rounded Hospitality. roundedhospitality.com</p>
-      <p>Each release keeps its own link on this page, and past editions stay online, so a citation never breaks.</p>
+      <p>Each release has its own page and link, and past editions stay online, so a citation never breaks.</p>
     </div>
     <div><h3>Editions</h3><ul>
       <li><b>Q1 2027:</b> releases January 12 to February 23.</li>
@@ -221,6 +86,7 @@ html{scroll-behavior:smooth}
   <div>
     <h2>About Rounded Hospitality</h2>
     <p>Rounded Hospitality is Brian Ferrell's independent research on how AI is changing hospitality, across hotels, restaurants, cruise, meetings and the people who book them. Brian has worked hospitality from the restaurant floor and hotel sales to distribution, digital marketing and payments.</p>
+    <p><a href="https://www.linkedin.com/in/brianvferrell/">Connect with Brian on LinkedIn</a></p>
   </div>
   <div>
     <h2>Talk with us</h2>
