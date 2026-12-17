@@ -64,3 +64,7 @@ html{scroll-behavior:smooth}
 .pager a{font-weight:600}
 .more{display:inline-block;margin-top:4px;font-weight:600;color:var(--orange)}
 footer a{color:#fff}
+.tldr{border-bottom:1px solid var(--line)}
+.tldr h2{margin-bottom:.4em}
+.tldr-links{display:flex;flex-wrap:wrap;gap:10px 24px;font-weight:600}
+.tldr-links a{color:var(--orange)}
