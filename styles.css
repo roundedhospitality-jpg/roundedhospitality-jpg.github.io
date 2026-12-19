@@ -130,3 +130,5 @@ h1,h2,.release-name strong,.finding-list p{letter-spacing:0!important;font-varia
 .about-copy{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;column-gap:9%;align-items:start}
 .about-copy>h2{grid-row:1/span 4}
 @media(max-width:800px){.about-trio{grid-template-columns:1fr;gap:26px}.about-trio figure:nth-child(2){margin-top:0}.about-copy{grid-template-columns:1fr}.about-copy>h2{grid-row:auto;margin-bottom:20px}}
+
+@media(max-width:800px){.booking-path.path5{min-width:0;transform:none;margin-right:0;max-width:100%}.footer-wordmark{max-width:100%}.footer-wordmark svg{max-width:100%;height:auto}}
