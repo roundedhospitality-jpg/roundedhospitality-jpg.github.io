@@ -9,7 +9,7 @@ The first study is The AI Booking Path Report, Q1 2027, first release January 12
 - [The booking path](https://roundedhospitality.com/booking-path/): A deep set of real traveler questions, each run on every major AI assistant. For every answer we record the first place it sends the traveler to book, and whether that path can pay a travel advisor commission.
 - [The AI journey](https://roundedhospitality.com/ai-journey/): Real trips are not one question. Multi-turn conversations run on every major AI assistant, and each ends with the same booking ask as a one-shot prompt. We compare the two endings and log what appears along the way.
 - [Showing up in AI answers](https://roundedhospitality.com/ai-visibility/): A practical playbook drawn from the data. We look at the hotels, restaurants, cruise lines and advisors that AI recommends, and what they have in common.
-- [Pulse survey](https://roundedhospitality.com/pulse-survey/): The first two releases show what AI recommends. The survey asks people what they actually do with it. Nine questions, about two minutes, open January 5 to 22, 2027.
+- [Pulse survey](https://roundedhospitality.com/pulse-survey/): The first two releases show what AI recommends. The survey asks the people on the receiving end, in hotels, cruise, travel agencies and travel technology, what they are seeing. About 3 minutes, open January 5 to 22, 2027.
 
 ## About
 
